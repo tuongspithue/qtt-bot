@@ -105,6 +105,9 @@ def render_emoji(ch, size):
         return None
 
 
+LOCAL_KEYS = ["Đồng Hới", "Dong Hoi", "Quảng Bình", "Quang Binh", "Quảng Trị", "Quang Tri"]
+
+
 def fetch_bg_image(queries, dest):
     """Tìm ảnh JPEG có giấy phép CC/công cộng trên Wikimedia Commons.
     Trả về dòng ghi nguồn (tác giả, giấy phép) hoặc '' nếu không tìm được."""
@@ -120,6 +123,9 @@ def fetch_bg_image(queries, dest):
                 headers=headers, timeout=30)
             pages = (r.json().get("query") or {}).get("pages") or {}
             for pg in sorted(pages.values(), key=lambda p: p.get("index", 0)):
+                title = pg.get("title", "")
+                if not any(k.lower() in title.lower() for k in LOCAL_KEYS):
+                    continue  # chỉ nhận ảnh có tên liên quan đến địa phương
                 info = (pg.get("imageinfo") or [{}])[0]
                 if info.get("mime") != "image/jpeg" or not info.get("thumburl"):
                     continue
@@ -132,8 +138,8 @@ def fetch_bg_image(queries, dest):
                 if img.status_code != 200 or len(img.content) < 20000:
                     continue
                 dest.write_bytes(img.content)
-                artist = unescape(artist).strip() or "không rõ tác giả"
-                return f"Ảnh nền: {artist}, {lic} (Wikimedia Commons)"
+                artist = unescape(artist).split("\n")[0].strip()[:120] or "không rõ tác giả"
+                return f"Ảnh nền: {artist}, {lic} (Wikimedia Commons: {title})"
         except Exception as e:
             print(f"[ảnh] {q}: {e}", file=sys.stderr)
     return ""
