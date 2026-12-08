@@ -110,7 +110,7 @@ def fetch_bg_image(queries, dest):
     Trả về dòng ghi nguồn (tác giả, giấy phép) hoặc '' nếu không tìm được."""
     import requests
     from html import unescape
-    headers = {"User-Agent": "QuangTriVuonMinh-bot/1.0 (bản tin video Facebook; liên hệ qua trang)"}
+    headers = {"User-Agent": "QuangTriVuonMinh-bot/1.0 (Facebook video; contact via page)"}
     for q in queries:
         try:
             r = requests.get("https://commons.wikimedia.org/w/api.php", params={
