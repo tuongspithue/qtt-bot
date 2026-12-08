@@ -50,12 +50,16 @@ def tts_edge(text, dest, voice, rate):
     async def _go():
         await edge_tts.Communicate(text, voice, rate=rate).save(str(dest))
 
-    try:
-        asyncio.run(_go())
-        return dest.exists() and dest.stat().st_size > 1000
-    except Exception as e:
-        print(f"[edge-tts] lỗi: {e}", file=sys.stderr)
-        return False
+    import time
+    for attempt in range(1, 4):  # dịch vụ hay ngắt kết nối tạm thời: thử lại có nghỉ
+        try:
+            asyncio.run(_go())
+            if dest.exists() and dest.stat().st_size > 1000:
+                return True
+        except Exception as e:
+            print(f"[edge-tts] lần {attempt} lỗi: {e}", file=sys.stderr)
+        time.sleep(3 * attempt)
+    return False
 
 
 def tts_gtts(text, dest):
