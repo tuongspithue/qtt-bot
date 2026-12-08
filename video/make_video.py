@@ -14,7 +14,7 @@ from pathlib import Path
 W, H, FPS = 1280, 720, 25
 HERE = Path(__file__).resolve().parent
 OUT = Path(os.environ.get("OUT_DIR", HERE / "out"))
-TEMPO = 1.08  # đọc nhanh hơn chút
+TEMPO = float(os.environ.get("TEMPO", "1.2"))  # tốc độ đọc (mặc định 1.2)
 
 FONT_CANDIDATES = [
     "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
@@ -129,13 +129,15 @@ def build(job):
         png = work / f"s{i}.png"
         draw_frame(sec, png, sec.get("bg", bg_default))
         raw = work / f"v{i}.mp3"
-        text = f"{sec.get('heading', '')}. {sec.get('text', '')}"
+        # Ghép tiêu đề bằng dấu phẩy để giọng đọc không ngắt quá nhiều
+        text = f"{sec.get('heading', '')}, {sec.get('text', '')}"
+        text = re.sub(r"[:;—–]", ",", text)
         has_voice = tts(emoji_clean(text), raw)
         if has_voice:
             sped = work / f"vs{i}.wav"
             run(["ffmpeg", "-y", "-i", str(raw), "-filter:a", f"atempo={TEMPO}",
                  "-ar", "44100", "-ac", "2", str(sped)])
-            secs = duration(sped) + 0.6
+            secs = duration(sped) + 0.3
             voices.append(sped)
         else:
             warnings.append(f"đoạn {i + 1}: không có giọng đọc, chạy im lặng")
