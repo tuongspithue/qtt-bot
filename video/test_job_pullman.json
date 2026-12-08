@@ -1,7 +1,7 @@
 {
   "job": "test-pullman-2026-12-08",
-  "title": "Khách sạn 5 sao Pullman ở Quảng Trị: 10 năm chưa xong",
-  "description": "Phân tích dự án khách sạn 5 sao Pullman ở Quảng Trị, dựa trên các báo Đầu tư, CafeF và Tuổi Trẻ.\n\nNguồn:\n- baodautu.vn: Quảng Trị gia hạn tiến độ dự án khách sạn 5 sao Pullman\n- cafef.vn: Khách sạn nghìn tỷ xây 10 năm chưa xong có cơ hội hồi sinh\n- tuoitre.vn: Dự án khách sạn Pullman Quảng Bình (Đồng Hới) được gia hạn sử dụng đất\n\n#QuangTriVuonMinh #KinhTeQuangTri",
+  "title": "Tòa nhà 5 sao bỏ hoang gần 10 năm: vì sao Pullman Quảng Trị vẫn chưa xong?",
+  "description": "📌 Mỗi ngày một sự kiện\n\nKhách sạn 5 sao Pullman ở Bảo Ninh, phường Đồng Hới: phần thô đã xây nhưng dừng nhiều năm. Theo báo Đầu Tư, dự án được gia hạn thời gian thực hiện đến trước ngày 31/12/2027. Video tổng hợp các mốc chính và điều người dân nên theo dõi.\n\nNguồn tham khảo:\n- baodautu.vn: Quảng Trị gia hạn tiến độ dự án khách sạn 5 sao Pullman\n- cafef.vn: Khách sạn nghìn tỷ xây 10 năm chưa xong có cơ hội hồi sinh\n- tuoitre.vn: Dự án khách sạn Pullman Quảng Bình (Đồng Hới) được gia hạn sử dụng đất\n\n#QuangTriVuonMinh #KinhTeQuangTri #MoiNgayMotSuKien",
   "page_id": "1468012176388818",
   "token_secret": "FB_PAGE_TOKEN_KTXH",
   "dry_run": "1",
@@ -14,25 +14,25 @@
     },
     {
       "heading": "Dự án có quy mô thế nào",
-      "text": "Dự án khách sạn năm sao Pullman được điều chỉnh tổng mức đầu tư lên 1.100 tỷ đồng vào năm 2019. Khu đất khoảng năm héc ta, nằm tại phường Đồng Hới. Đây là một trong những dự án chậm tiến độ nhiều năm tại khu vực ven biển của tỉnh.",
+      "text": "Dự án khách sạn năm sao Pullman nằm ven biển, khu Bảo Ninh thuộc phường Đồng Hới, tỉnh Quảng Trị. Theo báo Đầu Tư, đây là một trong những dự án chậm tiến độ nhiều năm tại khu vực ven biển của tỉnh.",
       "emoji": "📍",
       "bg": "#7F1D1D"
     },
     {
       "heading": "Vì sao dự án bị kéo dài",
-      "text": "Sau khi thi công xong phần thô của khối khách sạn và lớp sơn chống thấm bên ngoài, dự án dừng triển khai nhiều năm. Dự án đã nhiều lần được gia hạn tiến độ. Các báo chưa nêu đầy đủ lý do cụ thể ở từng giai đoạn, nên chúng ta cần đọc thêm văn bản chính thức để có bức tranh rõ ràng.",
+      "text": "Dự án đã thi công phần thô nhưng dừng lại nhiều năm. Theo báo Đầu Tư, dự án đã được gia hạn nhiều lần. Các báo chưa nêu đầy đủ lý do cụ thể ở từng giai đoạn, nên cần đọc thêm văn bản chính thức để có bức tranh rõ ràng.",
       "emoji": "🔎",
       "bg": "#9A3412"
     },
     {
       "heading": "Mới nhất",
-      "text": "Theo báo Tuổi Trẻ, cơ quan chức năng tỉnh Quảng Trị vừa gia hạn thời hạn sử dụng đất của dự án đến năm sau. Quyết định này cho dự án thêm thời gian, nhưng việc thi công phải được triển khai thực tế để giữ được cam kết.",
+      "text": "Theo báo Đầu Tư, UBND tỉnh gia hạn thời gian thực hiện, hoàn thành và đưa dự án vào hoạt động trước ngày 31 tháng 12 năm 2027. Quyết định này cho dự án thêm thời gian, còn tiến độ thi công thực tế mới là điều cần theo dõi.",
       "emoji": "📰",
       "bg": "#B71C1C"
     },
     {
       "heading": "Nếu hoàn thành thì được gì",
-      "text": "Theo phân tích của chúng tôi, một khách sạn năm sao sẽ bổ sung khu lưu trú cao cấp cho du khách đến Đồng Hới và các điểm du lịch lân cận. Đồng thời, việc một khu đất ven biển được đưa vào sử dụng sẽ giúp khu vực đô thị bớt hoang hóa.",
+      "text": "Theo chúng tôi, một khách sạn năm sao sẽ bổ sung khu lưu trú cao cấp cho du khách đến Đồng Hới và các điểm lân cận. Việc một khu đất ven biển được đưa vào sử dụng cũng giúp khu vực bớt hoang hóa.",
       "emoji": "🌊",
       "bg": "#7F1D1D"
     },
@@ -44,7 +44,7 @@
     },
     {
       "heading": "Cơ hội hồi sinh",
-      "text": "Báo CafeF đánh giá dự án có cơ hội hồi sinh sau nhiều năm dừng lại. Nếu đúng như vậy, đây sẽ là một trường hợp để các địa phương khác rút kinh nghiệm về cách theo dõi các dự án lớn đã cấp đất.",
+      "text": "Báo CafeF cho rằng dự án có cơ hội hồi sinh sau 10 năm chưa xong. Nếu đúng như vậy, đây sẽ là bài học để các địa phương theo dõi tốt hơn các dự án lớn đã cấp đất.",
       "emoji": "💡",
       "bg": "#B71C1C"
     },
@@ -56,5 +56,11 @@
     }
   ],
   "voice": "vi-VN-HoaiMyNeural",
-  "rate": "+25%"
+  "rate": "+25%",
+  "category": "Mỗi ngày một sự kiện",
+  "image_queries": [
+    "Pullman Đồng Hới",
+    "Đồng Hới biển",
+    "Quảng Trị biển"
+  ]
 }
