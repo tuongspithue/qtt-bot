@@ -1,0 +1,13 @@
+{
+  "job": "test-2026-12-08",
+  "title": "Thử nghiệm video phân tích",
+  "description": "Video thử nghiệm.",
+  "page_id": "1468012176388818",
+  "token_secret": "FB_PAGE_TOKEN_KTXH",
+  "dry_run": "1",
+  "sections": [
+    {"heading": "Mở đầu", "text": "Hôm nay chúng ta cùng xem một sự kiện đang được nhiều báo đưa tin.", "emoji": "📰", "bg": "#B71C1C"},
+    {"heading": "Bối cảnh", "text": "Đây là phần thử để kiểm tra giọng đọc, chữ và chuyển động.", "emoji": "📍", "bg": "#7F1D1D"},
+    {"heading": "Kết", "text": "Cảm ơn bạn đã xem. Hẹn gặp lại trong bản tin ngày mai.", "emoji": "🙏", "bg": "#9A3412"}
+  ]
+}

@@ -1,0 +1,55 @@
+name: Dung video phan tich (Quang Tri Vuon Minh)
+
+on:
+  repository_dispatch:
+    types: [make_video]          # Apps Script gửi job khi đã chọn sự kiện và viết kịch bản
+  workflow_dispatch:
+    inputs:
+      job_json:
+        description: "Nội dung job JSON (xem video/example_job.json)"
+        required: true
+      dry_run:
+        description: "1 = chỉ dựng, không đăng"
+        required: false
+        default: "1"
+
+concurrency:
+  group: video
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cài thư viện và font
+        run: |
+          pip install -r video/requirements.txt
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg fonts-noto-color-emoji fonts-dejavu-core
+      - name: Ghi job
+        env:
+          JOB_JSON: ${{ github.event.inputs.job_json }}
+          CLIENT_JOB: ${{ toJson(github.event.client_payload) }}
+        run: |
+          if [ -n "$JOB_JSON" ]; then printf '%s' "$JOB_JSON" > video/job.json; else printf '%s' "$CLIENT_JOB" > video/job.json; fi
+      - name: Dựng video và đăng
+        env:
+          FB_PAGE_TOKEN_KTXH: ${{ secrets.FB_PAGE_TOKEN_KTXH }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID_KTXH }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+        run: python video/make_video.py video/job.json
+      - name: Lưu video và kết quả
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ github.run_id }}
+          path: video/out/
+          if-no-files-found: ignore
