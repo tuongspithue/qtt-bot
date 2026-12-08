@@ -139,7 +139,8 @@ def fetch_bg_image(queries, dest):
                     continue
                 dest.write_bytes(img.content)
                 artist = unescape(artist).split("\n")[0].strip()[:120] or "không rõ tác giả"
-                return f"Ảnh nền: {artist}, {lic} (Wikimedia Commons: {title})"
+                name = re.sub(r"^File:", "", title).rsplit(".", 1)[0]
+                return f"Ảnh nền: \"{name}\", {lic}, nguồn Wikimedia Commons"
         except Exception as e:
             print(f"[ảnh] {q}: {e}", file=sys.stderr)
     return ""
