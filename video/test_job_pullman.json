@@ -7,9 +7,9 @@
   "dry_run": "1",
   "sections": [
     {
-      "heading": "Mở đầu",
-      "text": "Gần mười năm nay, một tòa nhà đã xây đến phần thô vẫn chưa thể đón khách. Đó là dự án khách sạn năm sao Pullman ở ven biển Quảng Trị. Hôm nay chúng ta cùng nhìn lại chuyện gì đã xảy ra, và điều gì đang chờ phía trước.",
-      "emoji": "🏨",
+      "heading": "Hook",
+      "text": "Gần mười năm nay, một tòa nhà năm sao đã xây xong phần thô ven biển Quảng Trị, nhưng vẫn đứng im. Vì sao một dự án có nghìn tỷ lại dừng lâu đến vậy? Hôm nay, chúng ta cùng tìm câu trả lời, từ những con số và tin tức đã được đưa tin.",
+      "emoji": "🎯",
       "bg": "#B71C1C"
     },
     {
@@ -54,5 +54,7 @@
       "emoji": "👀",
       "bg": "#7F1D1D"
     }
-  ]
+  ],
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "+25%"
 }

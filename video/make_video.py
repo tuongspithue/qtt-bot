@@ -42,15 +42,40 @@ def first_existing(paths):
     return next((p for p in paths if os.path.exists(p)), None)
 
 
-def tts(text, dest):
-    """Trả về True nếu tạo được giọng đọc."""
+def tts_edge(text, dest, voice, rate):
+    """Giọng Microsoft (edge-tts), tự nhiên hơn; trả về True nếu thành công."""
+    import asyncio
+    import edge_tts
+
+    async def _go():
+        await edge_tts.Communicate(text, voice, rate=rate).save(str(dest))
+
+    try:
+        asyncio.run(_go())
+        return dest.exists() and dest.stat().st_size > 1000
+    except Exception as e:
+        print(f"[edge-tts] lỗi: {e}", file=sys.stderr)
+        return False
+
+
+def tts_gtts(text, dest):
+    """Giọng Google (gTTS) — dự phòng."""
     try:
         from gtts import gTTS
         gTTS(text=text, lang="vi", slow=False).save(str(dest))
         return dest.exists() and dest.stat().st_size > 1000
     except Exception as e:  # mạng hoặc dịch vụ lỗi
-        print(f"[tts] lỗi: {e}", file=sys.stderr)
+        print(f"[gtts] lỗi: {e}", file=sys.stderr)
         return False
+
+
+def tts(text, dest, voice, rate):
+    """Trả về (ok, engine). Thứ tự: edge-tts → gTTS → im lặng (xử lý ở build)."""
+    if tts_edge(text, dest, voice, rate):
+        return True, "edge"
+    if tts_gtts(text, dest):
+        return True, "gtts"
+    return False, "none"
 
 
 def emoji_clean(text):
@@ -123,7 +148,9 @@ def build(job):
     bg_default = job.get("bg", "#B71C1C")
     sections = job["sections"]
     warnings = []
-    clips, voices = [], []
+    clips, voices, engines = [], [], []
+    voice = job.get("voice", "vi-VN-HoaiMyNeural")
+    rate = job.get("rate", "+25%")
 
     for i, sec in enumerate(sections):
         png = work / f"s{i}.png"
@@ -132,11 +159,16 @@ def build(job):
         # Ghép tiêu đề bằng dấu phẩy để giọng đọc không ngắt quá nhiều
         text = f"{sec.get('heading', '')}, {sec.get('text', '')}"
         text = re.sub(r"[:;—–]", ",", text)
-        has_voice = tts(emoji_clean(text), raw)
+        has_voice, engine = tts(emoji_clean(text), raw, voice, rate)
+        engines.append(engine)
         if has_voice:
             sped = work / f"vs{i}.wav"
-            run(["ffmpeg", "-y", "-i", str(raw), "-filter:a", f"atempo={TEMPO}",
-                 "-ar", "44100", "-ac", "2", str(sped)])
+            tempo_f = "" if engine == "edge" else f"-filter:a atempo={TEMPO} "
+            cmd = ["ffmpeg", "-y", "-i", str(raw)]
+            if tempo_f:
+                cmd += ["-filter:a", f"atempo={TEMPO}"]
+            cmd += ["-ar", "44100", "-ac", "2", str(sped)]
+            run(cmd)
             secs = duration(sped) + 0.3
             voices.append(sped)
         else:
@@ -167,6 +199,7 @@ def build(job):
     narr = work / "narr.wav"
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(vlist), str(narr)])
     total = duration(silent_video)
+    warnings.append("giọng đọc: " + ", ".join(sorted(set(engines))))
 
     # Nhạc nền
     music = HERE / "music" / "bg.mp3"
