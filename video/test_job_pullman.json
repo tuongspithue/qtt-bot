@@ -1,0 +1,58 @@
+{
+  "job": "test-pullman-2026-12-08",
+  "title": "Khách sạn 5 sao Pullman ở Quảng Trị: 10 năm chưa xong",
+  "description": "Phân tích dự án khách sạn 5 sao Pullman ở Quảng Trị, dựa trên các báo Đầu tư, CafeF và Tuổi Trẻ.\n\nNguồn:\n- baodautu.vn: Quảng Trị gia hạn tiến độ dự án khách sạn 5 sao Pullman\n- cafef.vn: Khách sạn nghìn tỷ xây 10 năm chưa xong có cơ hội hồi sinh\n- tuoitre.vn: Dự án khách sạn Pullman Quảng Bình (Đồng Hới) được gia hạn sử dụng đất\n\n#QuangTriVuonMinh #KinhTeQuangTri",
+  "page_id": "1468012176388818",
+  "token_secret": "FB_PAGE_TOKEN_KTXH",
+  "dry_run": "1",
+  "sections": [
+    {
+      "heading": "Mở đầu",
+      "text": "Gần mười năm nay, một tòa nhà đã xây đến phần thô vẫn chưa thể đón khách. Đó là dự án khách sạn năm sao Pullman ở ven biển Quảng Trị. Hôm nay chúng ta cùng nhìn lại chuyện gì đã xảy ra, và điều gì đang chờ phía trước.",
+      "emoji": "🏨",
+      "bg": "#B71C1C"
+    },
+    {
+      "heading": "Dự án có quy mô thế nào",
+      "text": "Dự án khách sạn năm sao Pullman được điều chỉnh tổng mức đầu tư lên 1.100 tỷ đồng vào năm 2019. Khu đất khoảng năm héc ta, nằm tại phường Đồng Hới. Đây là một trong những dự án chậm tiến độ nhiều năm tại khu vực ven biển của tỉnh.",
+      "emoji": "📍",
+      "bg": "#7F1D1D"
+    },
+    {
+      "heading": "Vì sao dự án bị kéo dài",
+      "text": "Sau khi thi công xong phần thô của khối khách sạn và lớp sơn chống thấm bên ngoài, dự án dừng triển khai nhiều năm. Dự án đã nhiều lần được gia hạn tiến độ. Các báo chưa nêu đầy đủ lý do cụ thể ở từng giai đoạn, nên chúng ta cần đọc thêm văn bản chính thức để có bức tranh rõ ràng.",
+      "emoji": "🔎",
+      "bg": "#9A3412"
+    },
+    {
+      "heading": "Mới nhất",
+      "text": "Theo báo Tuổi Trẻ, cơ quan chức năng tỉnh Quảng Trị vừa gia hạn thời hạn sử dụng đất của dự án đến năm sau. Quyết định này cho dự án thêm thời gian, nhưng việc thi công phải được triển khai thực tế để giữ được cam kết.",
+      "emoji": "📰",
+      "bg": "#B71C1C"
+    },
+    {
+      "heading": "Nếu hoàn thành thì được gì",
+      "text": "Theo phân tích của chúng tôi, một khách sạn năm sao sẽ bổ sung khu lưu trú cao cấp cho du khách đến Đồng Hới và các điểm du lịch lân cận. Đồng thời, việc một khu đất ven biển được đưa vào sử dụng sẽ giúp khu vực đô thị bớt hoang hóa.",
+      "emoji": "🌊",
+      "bg": "#7F1D1D"
+    },
+    {
+      "heading": "Nhìn từ hai phía",
+      "text": "Nhà đầu tư cần đủ vốn và thời gian để hoàn thành công trình. Địa phương cần một dự án đúng hẹn để không lãng phí mặt bằng đẹp. Cả hai đều có lý do chính đáng. Điều quan trọng nhất là các mốc tiến độ được công khai và thực hiện đúng.",
+      "emoji": "⚖️",
+      "bg": "#9A3412"
+    },
+    {
+      "heading": "Cơ hội hồi sinh",
+      "text": "Báo CafeF đánh giá dự án có cơ hội hồi sinh sau nhiều năm dừng lại. Nếu đúng như vậy, đây sẽ là một trường hợp để các địa phương khác rút kinh nghiệm về cách theo dõi các dự án lớn đã cấp đất.",
+      "emoji": "💡",
+      "bg": "#B71C1C"
+    },
+    {
+      "heading": "Điều người dân nên theo dõi",
+      "text": "Ba điều đáng theo dõi: tiến độ thi công sau khi gia hạn đất, mốc khởi công lại được công bố, và việc giải trình công khai với người dân. Cảm ơn bạn đã xem. Hãy theo dõi trang để không bỏ lỡ các phân tích tiếp theo.",
+      "emoji": "👀",
+      "bg": "#7F1D1D"
+    }
+  ]
+}
