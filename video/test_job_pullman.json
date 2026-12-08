@@ -4,7 +4,7 @@
   "description": "📌 Mỗi ngày một sự kiện\n\nKhách sạn 5 sao Pullman ở Bảo Ninh, phường Đồng Hới: phần thô đã xây nhưng dừng nhiều năm. Theo báo Đầu Tư, dự án được gia hạn thời gian thực hiện đến trước ngày 31/12/2027. Video tổng hợp các mốc chính và điều người dân nên theo dõi.\n\nNguồn tham khảo:\n- baodautu.vn: Quảng Trị gia hạn tiến độ dự án khách sạn 5 sao Pullman\n- cafef.vn: Khách sạn nghìn tỷ xây 10 năm chưa xong có cơ hội hồi sinh\n- tuoitre.vn: Dự án khách sạn Pullman Quảng Bình (Đồng Hới) được gia hạn sử dụng đất\n\n#QuangTriVuonMinh #KinhTeQuangTri #MoiNgayMotSuKien",
   "page_id": "1468012176388818",
   "token_secret": "FB_PAGE_TOKEN_KTXH",
-  "dry_run": "1",
+  "dry_run": "0",
   "sections": [
     {
       "heading": "Hook",
