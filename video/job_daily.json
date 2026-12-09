@@ -1,0 +1,66 @@
+{
+  "job": "daily-2026-12-09-bacsi-tuyen-xa",
+  "title": "94 bác sĩ về trạm y tế xã Quảng Trị: khám bệnh gần nhà từ tháng 12",
+  "description": "📌 Mỗi ngày một sự kiện\n\nQuảng Trị đưa bác sĩ tuyến tỉnh về trạm y tế xã: đợt đầu 94 bác sĩ hỗ trợ 51 xã, phường trong giai đoạn 2026–2027. Mỗi thứ Sáu hằng tuần, mỗi bệnh viện tham gia cử ít nhất một bác sĩ đến một trạm y tế.\n\nNguồn tham khảo:\n- tienphong.vn: Quảng Trị luân phiên đưa 94 bác sĩ về khám, chữa bệnh tại trạm y tế\n- tuoitre.vn: 94 bác sĩ tuyến trên về 'cắm chốt' trạm y tế xã ở Quảng Trị hưởng phụ cấp ra sao?\n- giaoducthoidai.vn: Quảng Trị luân phiên 94 bác sĩ về trạm y tế cấp xã\n- vietbao.vn: Quảng Trị: Tăng cường bác sĩ về tuyến xã để nâng cao chất lượng y tế cơ sở\n- vov.vn: Quảng Trị cử bác sĩ luân phiên đến công tác, khám chữa bệnh tại trạm y tế cấp xã\n\n#QuangTriVuonMinh #MoiNgayMotSuKien #YTeQuangTri",
+  "page_id": "1468012176388818",
+  "token_secret": "FB_PAGE_TOKEN_KTXH",
+  "voice": "vi-VN-HoaiMyNeural",
+  "rate": "+25%",
+  "image_queries": [
+    "Trạm y tế Quảng Trị",
+    "Quảng Trị",
+    "Đông Hà Quảng Trị"
+  ],
+  "category": "Mỗi ngày một sự kiện",
+  "dry_run": "1",
+  "sections": [
+    {
+      "heading": "Hook",
+      "emoji": "🎯",
+      "bg": "#0D47A1",
+      "text": "Khám bệnh thông thường mà phải đi xa thì ai cũng ngại. Quảng Trị vừa triển khai chương trình đưa bác sĩ tuyến tỉnh về các trạm y tế xã, để người dân khám gần nhà hơn. Chương trình này cụ thể ra sao?"
+    },
+    {
+      "heading": "Chương trình là gì",
+      "emoji": "📋",
+      "bg": "#1565C0",
+      "text": "Ngày 20 tháng 11, UBND tỉnh Quảng Trị tổ chức hội nghị triển khai chương trình luân phiên bác sĩ về công tác tại trạm y tế cấp xã. Chương trình thực hiện theo Nghị quyết 72 của Bộ Chính trị, và cụ thể hóa Nghị quyết của HĐND tỉnh về nhân lực y tế giai đoạn 2026 đến 2030."
+    },
+    {
+      "heading": "Đợt đầu",
+      "emoji": "🏥",
+      "bg": "#0D47A1",
+      "text": "Trong giai đoạn 2026 đến 2027, đợt đầu có 94 bác sĩ từ các bệnh viện được cử đến hỗ trợ 51 xã, phường có nhu cầu. Báo Tuổi Trẻ cho biết, từ ngày 11 tháng 12 tỉnh phát động đợt luân phiên đầu tiên, và trong tháng 12 có 25 lượt bác sĩ bắt đầu nhiệm vụ."
+    },
+    {
+      "heading": "Bác sĩ làm gì",
+      "emoji": "🩺",
+      "bg": "#1565C0",
+      "text": "Bác sĩ tuyến trên khám và điều trị ban đầu, theo dõi bệnh mạn tính, chăm sóc người cao tuổi, thai phụ và trẻ em, đồng thời hướng dẫn nhân viên trạm. Bác sĩ có thể làm việc liên tục từ một tháng trở lên, hoặc hỗ trợ hai ngày mỗi tuần."
+    },
+    {
+      "heading": "Thứ Sáu hằng tuần",
+      "emoji": "📅",
+      "bg": "#0D47A1",
+      "text": "Mỗi bệnh viện tham gia phải cử ít nhất một bác sĩ đến một trạm y tế vào mỗi thứ Sáu, để khám và chữa bệnh tại trạm. Đây là mô hình tăng cường bác sĩ được triển khai song song với các đợt luân phiên."
+    },
+    {
+      "heading": "Vì sao cần",
+      "emoji": "📊",
+      "bg": "#1565C0",
+      "text": "Toàn tỉnh có 77 trạm y tế xã với 436 bác sĩ, trung bình 5,66 bác sĩ mỗi trạm. Nhưng 21 trạm chỉ có từ 2 đến 4 bác sĩ, nên nhân lực đang phân bố chưa đều giữa các trạm."
+    },
+    {
+      "heading": "Nhìn từ hai phía",
+      "emoji": "⚖️",
+      "bg": "#0D47A1",
+      "text": "Với người dân, khám gần nhà là lợi ích rõ nhất. Với trạm, bác sĩ luân phiên giúp giảm tải cho tuyến trên. Hiệu quả lâu dài còn phụ thuộc vào việc chuyển giao kỹ thuật cho nhân viên trạm. Các báo đã đưa tin chưa nêu đầy đủ điều kiện cụ thể ở từng trạm."
+    },
+    {
+      "heading": "Điều người dân nên theo dõi",
+      "emoji": "👉",
+      "bg": "#1565C0",
+      "text": "Người dân nên theo dõi thông báo của trạm y tế xã, phường nơi mình sinh sống, để biết lịch bác sĩ về trạm cụ thể. Cảm ơn bạn đã theo dõi, hẹn gặp lại trong các phân tích tiếp theo."
+    }
+  ]
+}
