@@ -12,7 +12,7 @@
     "Đông Hà Quảng Trị"
   ],
   "category": "Mỗi ngày một sự kiện",
-  "dry_run": "1",
+  "dry_run": "0",
   "sections": [
     {
       "heading": "Hook",
