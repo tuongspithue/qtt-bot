@@ -1,66 +1,28 @@
 {
-  "job": "daily-2026-12-09-bacsi-tuyen-xa",
-  "title": "94 bác sĩ về trạm y tế xã Quảng Trị: khám bệnh gần nhà từ tháng 12",
-  "description": "📌 Mỗi ngày một sự kiện\n\nQuảng Trị đưa bác sĩ tuyến tỉnh về trạm y tế xã: đợt đầu 94 bác sĩ hỗ trợ 51 xã, phường trong giai đoạn 2026–2027. Mỗi thứ Sáu hằng tuần, mỗi bệnh viện tham gia cử ít nhất một bác sĩ đến một trạm y tế.\n\nNguồn tham khảo:\n- tienphong.vn: Quảng Trị luân phiên đưa 94 bác sĩ về khám, chữa bệnh tại trạm y tế\n- tuoitre.vn: 94 bác sĩ tuyến trên về 'cắm chốt' trạm y tế xã ở Quảng Trị hưởng phụ cấp ra sao?\n- giaoducthoidai.vn: Quảng Trị luân phiên 94 bác sĩ về trạm y tế cấp xã\n- vietbao.vn: Quảng Trị: Tăng cường bác sĩ về tuyến xã để nâng cao chất lượng y tế cơ sở\n- vov.vn: Quảng Trị cử bác sĩ luân phiên đến công tác, khám chữa bệnh tại trạm y tế cấp xã\n\n#QuangTriVuonMinh #MoiNgayMotSuKien #YTeQuangTri",
+  "job": "daily-2026-12-10-oc-sen-chau-phi",
+  "title": "Quảng Trị cấm nuôi, mua bán ốc sên châu Phi, kể cả trên mạng",
+  "description": "📌 Mỗi ngày một sự kiện\n\nUBND tỉnh Quảng Trị yêu cầu kiểm soát chặt việc nuôi, lưu giữ, mua bán và vận chuyển ốc sên châu Phi. Cấp xã phải cấm quảng cáo, mua bán, kể cả trên mạng xã hội. Các báo chưa nêu mức xử phạt cụ thể và thời hạn thực hiện.\n\nNguồn tham khảo:\n- vietnamplus.vn: Quảng Trị ngăn chặn hoạt động nuôi, kinh doanh ốc sên châu Phi\n- tuoitre.vn: Quảng Trị cấm mua bán, quảng cáo ốc sên châu Phi, kể cả trên mạng\n- thuonghieucongluan.com.vn: Quảng Trị tăng cường kiểm soát, ngăn chặn, xử lý nghiêm hành vi nuôi, mua bán ốc sên châu Phi\n- moitruong.net.vn: Ngăn chặn nuôi, kinh doanh ốc sên châu Phi để bảo vệ môi trường\n\n#QuangTriVuonMinh #MoiNgayMotSuKien #OcSenChauPhi",
   "page_id": "1468012176388818",
   "token_secret": "FB_PAGE_TOKEN_KTXH",
   "voice": "vi-VN-HoaiMyNeural",
   "rate": "+25%",
   "image_queries": [
-    "Trạm y tế Quảng Trị",
     "Quảng Trị",
-    "Đông Hà Quảng Trị"
+    "Đông Hà Quảng Trị",
+    "Quảng Trị nông thôn"
   ],
   "category": "Mỗi ngày một sự kiện",
-  "dry_run": "0",
+  "dry_run": "1",
   "sections": [
-    {
-      "heading": "Hook",
-      "emoji": "🎯",
-      "bg": "#0D47A1",
-      "text": "Khám bệnh thông thường mà phải đi xa thì ai cũng ngại. Quảng Trị vừa triển khai chương trình đưa bác sĩ tuyến tỉnh về các trạm y tế xã, để người dân khám gần nhà hơn. Chương trình này cụ thể ra sao?"
-    },
-    {
-      "heading": "Chương trình là gì",
-      "emoji": "📋",
-      "bg": "#1565C0",
-      "text": "Ngày 20 tháng 11, UBND tỉnh Quảng Trị tổ chức hội nghị triển khai chương trình luân phiên bác sĩ về công tác tại trạm y tế cấp xã. Chương trình thực hiện theo Nghị quyết 72 của Bộ Chính trị, và cụ thể hóa Nghị quyết của HĐND tỉnh về nhân lực y tế giai đoạn 2026 đến 2030."
-    },
-    {
-      "heading": "Đợt đầu",
-      "emoji": "🏥",
-      "bg": "#0D47A1",
-      "text": "Trong giai đoạn 2026 đến 2027, đợt đầu có 94 bác sĩ từ các bệnh viện được cử đến hỗ trợ 51 xã, phường có nhu cầu. Báo Tuổi Trẻ cho biết, từ ngày 11 tháng 12 tỉnh phát động đợt luân phiên đầu tiên, và trong tháng 12 có 25 lượt bác sĩ bắt đầu nhiệm vụ."
-    },
-    {
-      "heading": "Bác sĩ làm gì",
-      "emoji": "🩺",
-      "bg": "#1565C0",
-      "text": "Bác sĩ tuyến trên khám và điều trị ban đầu, theo dõi bệnh mạn tính, chăm sóc người cao tuổi, thai phụ và trẻ em, đồng thời hướng dẫn nhân viên trạm. Bác sĩ có thể làm việc liên tục từ một tháng trở lên, hoặc hỗ trợ hai ngày mỗi tuần."
-    },
-    {
-      "heading": "Thứ Sáu hằng tuần",
-      "emoji": "📅",
-      "bg": "#0D47A1",
-      "text": "Mỗi bệnh viện tham gia phải cử ít nhất một bác sĩ đến một trạm y tế vào mỗi thứ Sáu, để khám và chữa bệnh tại trạm. Đây là mô hình tăng cường bác sĩ được triển khai song song với các đợt luân phiên."
-    },
-    {
-      "heading": "Vì sao cần",
-      "emoji": "📊",
-      "bg": "#1565C0",
-      "text": "Toàn tỉnh có 77 trạm y tế xã với 436 bác sĩ, trung bình 5,66 bác sĩ mỗi trạm. Nhưng 21 trạm chỉ có từ 2 đến 4 bác sĩ, nên nhân lực đang phân bố chưa đều giữa các trạm."
-    },
-    {
-      "heading": "Nhìn từ hai phía",
-      "emoji": "⚖️",
-      "bg": "#0D47A1",
-      "text": "Với người dân, khám gần nhà là lợi ích rõ nhất. Với trạm, bác sĩ luân phiên giúp giảm tải cho tuyến trên. Hiệu quả lâu dài còn phụ thuộc vào việc chuyển giao kỹ thuật cho nhân viên trạm. Các báo đã đưa tin chưa nêu đầy đủ điều kiện cụ thể ở từng trạm."
-    },
-    {
-      "heading": "Điều người dân nên theo dõi",
-      "emoji": "👉",
-      "bg": "#1565C0",
-      "text": "Người dân nên theo dõi thông báo của trạm y tế xã, phường nơi mình sinh sống, để biết lịch bác sĩ về trạm cụ thể. Cảm ơn bạn đã theo dõi, hẹn gặp lại trong các phân tích tiếp theo."
-    }
+    {"heading": "Hook", "emoji": "🐌", "bg": "#1B5E20", "text": "Một loài ốc đang được rao bán trên mạng với lời hứa lợi nhuận cao, nhưng Quảng Trị vừa yêu cầu siết chặt việc nuôi và buôn bán loài này. Vì sao chuyện một loài ốc lại được quản lý nghiêm đến vậy?"},
+    {"heading": "Loài ốc nào", "emoji": "🔎", "bg": "#2E7D32", "text": "Đây là ốc sên châu Phi, tên khoa học là Achatina fulica, có nguồn gốc từ Đông Phi. Loài này được đưa vào Việt Nam từ nhiều thập kỷ trước. Theo Bộ Nông nghiệp và Môi trường, đây là loài ngoại lai xâm hại, nằm trong danh mục theo Thông tư số 69 năm 2025."},
+    {"heading": "Mức độ lan rộng", "emoji": "📍", "bg": "#1B5E20", "text": "Đến ngày 1 tháng 12 năm 2026, loài này đã được ghi nhận ở 29 trên 34 tỉnh thành trên cả nước. Pháp luật hiện nghiêm cấm nuôi trồng và kinh doanh loài này dưới mọi hình thức. Các báo chưa nêu mức phạt cụ thể đối với từng hành vi vi phạm."},
+    {"heading": "Chiêu rao bán", "emoji": "⚠️", "bg": "#33691E", "text": "Trên mạng, loài ốc này được rao bán với các tên gọi như ốc ma, ốc sên hoa hay ốc sên sạch. Người bán thường hứa lợi nhuận cao và cam kết thu mua lại. Theo VietnamPlus và Môi trường và Cuộc sống, đã có người bị thiệt tiền."},
+    {"heading": "Quảng Trị làm gì", "emoji": "📋", "bg": "#1B5E20", "text": "Ngày 6 tháng 12 năm 2026, UBND tỉnh Quảng Trị yêu cầu các sở, ngành và địa phương kiểm tra, kiểm soát việc nuôi, lưu giữ, mua bán và vận chuyển ốc sên châu Phi. Sở Nông nghiệp và Môi trường hướng dẫn kiểm tra. Sở Công Thương siết chặt việc mua bán, kể cả trên các sàn thương mại điện tử."},
+    {"heading": "Cấm quảng cáo", "emoji": "🚫", "bg": "#2E7D32", "text": "Ủy ban nhân dân cấp xã, phường và đặc khu phải cấm mọi hoạt động quảng cáo, giới thiệu, cung cấp giống, mua bán và thu mua, kể cả trên mạng xã hội. Theo Tuổi Trẻ, một số xã, phường như Trường Ninh, Kim Phú và Bến Quan báo cáo chưa phát hiện hoạt động nuôi hay buôn bán. Tuổi Trẻ cũng cho biết việc phát hiện loài này phụ thuộc nhiều vào phản ánh của người dân."},
+    {"heading": "Người đang nuôi", "emoji": "🧤", "bg": "#33691E", "text": "Chủ nuôi phải tự thu gom và tiêu hủy ốc đang sống, không để ốc thoát ra môi trường. Người dân được đề nghị cam kết không nuôi, không mua bán và không vận chuyển ốc sên châu Phi hay trứng của chúng. Theo các báo, việc ngăn chặn từ khâu nuôi và buôn bán là cách làm đầu tiên được nêu."},
+    {"heading": "Vì sao cần làm", "emoji": "🌿", "bg": "#1B5E20", "text": "Loài này thuộc nhóm ngoại lai xâm hại, nên nếu phát tán ra tự nhiên thì có thể gây hại cho môi trường. Vì vậy, việc kiểm soát được đặt ở ngay khâu nuôi, lưu giữ và mua bán để hạn chế ốc thoát ra ngoài. Người dân có thể giúp bằng cách không mua bán và báo cho chính quyền địa phương khi phát hiện."},
+    {"heading": "Điều chưa rõ", "emoji": "❓", "bg": "#2E7D32", "text": "Các báo chưa nêu thời hạn thực hiện, ngày có hiệu lực và mức xử phạt cụ thể của tỉnh. Có báo nêu số công văn của tỉnh, nhưng các báo khác không nêu. Người xem nên theo dõi văn bản chính thức của tỉnh để có thêm chi tiết."},
+    {"heading": "Kết", "emoji": "👀", "bg": "#33691E", "text": "Đây là vấn đề liên quan trực tiếp đến người nuôi, người bán và cả người mua trên mạng. Trang sẽ tiếp tục theo dõi các diễn biến tiếp theo của vấn đề này. Cảm ơn bạn đã xem video, hẹn gặp lại trong chuyên mục Mỗi ngày một sự kiện."}
   ]
 }
