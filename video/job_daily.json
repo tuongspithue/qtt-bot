@@ -12,7 +12,7 @@
     "Quảng Trị nông thôn"
   ],
   "category": "Mỗi ngày một sự kiện",
-  "dry_run": "1",
+  "dry_run": "0",
   "sections": [
     {"heading": "Hook", "emoji": "🐌", "bg": "#1B5E20", "text": "Một loài ốc đang được rao bán trên mạng với lời hứa lợi nhuận cao, nhưng Quảng Trị vừa yêu cầu siết chặt việc nuôi và buôn bán loài này. Vì sao chuyện một loài ốc lại được quản lý nghiêm đến vậy?"},
     {"heading": "Loài ốc nào", "emoji": "🔎", "bg": "#2E7D32", "text": "Đây là ốc sên châu Phi, tên khoa học là Achatina fulica, có nguồn gốc từ Đông Phi. Loài này được đưa vào Việt Nam từ nhiều thập kỷ trước. Theo Bộ Nông nghiệp và Môi trường, đây là loài ngoại lai xâm hại, nằm trong danh mục theo Thông tư số 69 năm 2025."},
