@@ -22,6 +22,38 @@ class Skip(Exception):
     pass
 
 
+_endpoint = None
+
+
+def resolve_endpoint():
+    """Chọn model Gemini còn hoạt động: thử MODEL trước, nếu 404 thì lấy model flash đầu tiên của khóa."""
+    global _endpoint
+    if _endpoint:
+        return _endpoint
+    base = "https://generativelanguage.googleapis.com/v1beta/models"
+    try:
+        r = requests.get(f"{base}/{MODEL}", params={"key": KEY}, timeout=30)
+        if r.status_code == 200:
+            _endpoint = f"{base}/{MODEL}:generateContent"
+            return _endpoint
+    except Exception:
+        pass
+    r = requests.get(base, params={"key": KEY, "pageSize": 200}, timeout=30)
+    if r.status_code != 200:
+        raise Skip(f"không lấy được danh sách model: {r.status_code}")
+    names = []
+    for m in r.json().get("models", []):
+        n = m.get("name", "").replace("models/", "")
+        if "generateContent" in m.get("supportedGenerationMethods", []) and "flash" in n \
+                and not any(x in n for x in ("lite", "image", "tts", "live", "embedding")):
+            names.append(n)
+    if not names:
+        raise Skip("khóa không có model flash nào")
+    names.sort(reverse=True)
+    _endpoint = f"{base}/{names[0]}:generateContent"
+    return _endpoint
+
+
 def gemini(prompt, grounded=False):
     if not KEY:
         raise Skip("thiếu GEMINI_API_KEY")
@@ -30,7 +62,7 @@ def gemini(prompt, grounded=False):
         body["tools"] = [{"google_search": {}}]
     last = ""
     for attempt in range(3):
-        r = requests.post(ENDPOINT, params={"key": KEY}, json=body, timeout=180)
+        r = requests.post(resolve_endpoint(), params={"key": KEY}, json=body, timeout=180)
         if r.status_code == 200:
             cand = (r.json().get("candidates") or [{}])[0]
             return "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
