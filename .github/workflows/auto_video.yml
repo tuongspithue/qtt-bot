@@ -1,0 +1,53 @@
+name: Video tự động hằng ngày (Mỗi ngày một sự kiện)
+
+on:
+  schedule:
+    - cron: "7 13 * * *"          # 20:07 giờ Việt Nam mỗi tối
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "1 = chỉ dựng, không đăng"
+        required: false
+        default: "1"
+
+concurrency:
+  group: video
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  auto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cài thư viện và font
+        run: |
+          pip install -r video/requirements.txt
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg fonts-noto-color-emoji fonts-dejavu-core
+      - name: Tự chọn sự kiện và viết kịch bản
+        id: auto
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+        run: python video/auto_job.py
+      - name: Dựng video và đăng
+        if: steps.auto.outputs.skip != '1'
+        env:
+          FB_PAGE_TOKEN_KTXH: ${{ secrets.FB_PAGE_TOKEN_KTXH }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID_KTXH }}
+          DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+        run: python video/make_video.py video/job.json
+      - name: Lưu kết quả
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: auto-video-${{ github.run_id }}
+          path: video/out/
+          if-no-files-found: ignore
