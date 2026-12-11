@@ -10,7 +10,7 @@ HERE = Path(__file__).resolve().parent
 OUT = HERE / "out"
 JOB = HERE / "job.json"
 KEY = os.environ.get("GEMINI_API_KEY", "")
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 ENDPOINT = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
 MIN_SOURCES = 2
 PAGE_ID = "1468012176388818"
@@ -25,19 +25,15 @@ class Skip(Exception):
 _endpoint = None
 
 
-def resolve_endpoint():
-    """Chọn model Gemini còn hoạt động: thử MODEL trước, nếu 404 thì lấy model flash đầu tiên của khóa."""
+def resolve_endpoint(force_list=False):
+    """Dùng MODEL; nếu model không còn cho khóa mới (404) thì lấy model flash/lite đầu tiên đang dùng được."""
     global _endpoint
-    if _endpoint:
+    if _endpoint and not force_list:
         return _endpoint
     base = "https://generativelanguage.googleapis.com/v1beta/models"
-    try:
-        r = requests.get(f"{base}/{MODEL}", params={"key": KEY}, timeout=30)
-        if r.status_code == 200:
-            _endpoint = f"{base}/{MODEL}:generateContent"
-            return _endpoint
-    except Exception:
-        pass
+    if not force_list:
+        _endpoint = f"{base}/{MODEL}:generateContent"
+        return _endpoint
     r = requests.get(base, params={"key": KEY, "pageSize": 200}, timeout=30)
     if r.status_code != 200:
         raise Skip(f"không lấy được danh sách model: {r.status_code}")
@@ -45,7 +41,7 @@ def resolve_endpoint():
     for m in r.json().get("models", []):
         n = m.get("name", "").replace("models/", "")
         if "generateContent" in m.get("supportedGenerationMethods", []) and "flash" in n \
-                and not any(x in n for x in ("lite", "image", "tts", "live", "embedding")):
+                and not any(x in n for x in ("image", "tts", "live", "embedding")):
             names.append(n)
     if not names:
         raise Skip("khóa không có model flash nào")
@@ -62,7 +58,8 @@ def gemini(prompt, grounded=False):
         body["tools"] = [{"google_search": {}}]
     last = ""
     for attempt in range(3):
-        r = requests.post(resolve_endpoint(), params={"key": KEY}, json=body, timeout=180)
+        r = requests.post(resolve_endpoint(force_list=(attempt > 0 and last.startswith("404"))),
+                          params={"key": KEY}, json=body, timeout=180)
         if r.status_code == 200:
             cand = (r.json().get("candidates") or [{}])[0]
             return "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
