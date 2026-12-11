@@ -57,14 +57,16 @@ def gemini(prompt, grounded=False):
     if grounded:
         body["tools"] = [{"google_search": {}}]
     last = ""
-    for attempt in range(3):
+    for attempt in range(2):
         r = requests.post(resolve_endpoint(force_list=(attempt > 0 and last.startswith("404"))),
                           params={"key": KEY}, json=body, timeout=180)
         if r.status_code == 200:
             cand = (r.json().get("candidates") or [{}])[0]
             return "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
         last = f"{r.status_code}: {r.text[:200]}"
-        time.sleep(5 * (attempt + 1))
+        if r.status_code == 429:  # hết hạn mức: không thử lại để khỏi tốn lượt
+            break
+        time.sleep(10)
     raise Skip(f"Gemini lỗi {last}")
 
 
@@ -156,19 +158,13 @@ def main():
         facts_text = json.dumps(articles, ensure_ascii=False)
 
         data = parse_json(gemini(SCRIPT_RULES + "\nDanh sách bài đã kiểm chứng:\n" + facts_text))
-        for attempt in range(2):
-            check = parse_json(gemini(
-                "So sánh kịch bản dưới đây với danh sách bài. Liệt kê mọi tên người, chức vụ, số liệu, ngày tháng, "
-                "sự việc không có trong bài. Trả về JSON {\"unsupported\": [\"...\"]} (rỗng nếu đều đúng).\n"
-                f"KỊCH BẢN: {json.dumps(data, ensure_ascii=False)}\nBÀI: {facts_text}"))
-            bad = check.get("unsupported") or []
-            if not bad:
-                break
-            data = parse_json(gemini(
-                SCRIPT_RULES + "\nSửa các chỗ sau, chỉ dùng dữ kiện trong bài: " + json.dumps(bad, ensure_ascii=False)
-                + "\nDanh sách bài:\n" + facts_text))
-        else:
-            raise Skip("kịch bản còn nội dung chưa kiểm chứng sau khi sửa")
+        # Khóa miễn phí: chỉ 1 lần kiểm tra, không sửa vòng lặp để tiết kiệm lượt gọi
+        check = parse_json(gemini(
+            "So sánh kịch bản dưới đây với danh sách bài. Liệt kê mọi tên người, chức vụ, số liệu, ngày tháng, "
+            "sự việc không có trong bài. Trả về JSON {\"unsupported\": [\"...\"]} (rỗng nếu đều đúng).\n"
+            f"KỊCH BẢN: {json.dumps(data, ensure_ascii=False)}\nBÀI: {facts_text}"))
+        if check.get("unsupported"):
+            raise Skip("kịch bản có nội dung chưa kiểm chứng, bỏ qua để không đăng sai")
 
         sections = data["sections"]
         sources_lines = "\n".join(f"- {a.get('outlet')}: {a.get('title')}" for a in articles)
